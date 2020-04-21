@@ -65,6 +65,7 @@ Consider the function:
 ```Scala
 def test(x: Int, y: Int) = x * x
 ```
+Note that the argument `y` is not used in the body of the function.
 
 1) `test(2,3)`
 
